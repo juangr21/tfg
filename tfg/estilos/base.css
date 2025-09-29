@@ -1,0 +1,1104 @@
+body, html{
+    margin: 0;
+    padding: 0;
+    font-size: 1.1rem;
+    box-sizing: content-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif, Courier, monospace;
+    background-color: rgb(221, 245, 227);
+}
+body{
+    background-color: rgb(221, 245, 227);
+}
+body h1,body h2,body h3 {
+    color: rgb(39, 124, 39);
+}
+header{
+    top: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 2;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+html a {
+    text-decoration: none;
+    color: rgb(39, 124, 39);
+}
+
+#lEmpresa{
+    max-width: 300px;
+}
+
+#logoutIcon{
+    max-width: 20px;
+}
+
+#formHeader{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    gap: 3%;
+    justify-content: flex-end;
+    margin-right: 2%;
+}
+/** Página Inicio Sesión*/
+
+#contenido{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(31, 97, 31);
+    margin-bottom: 10%;
+}
+
+#contenido>h3 {
+    width: 20%;
+    height: 100%;
+    background-color: rgb(205, 207, 205);
+    border: 1px rgb(39, 124, 39) solid;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contenido>h3 form{
+    width: 50%;
+    height: 80%;
+    padding-top: 8%;
+    padding-bottom: 8%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+h3#registro{
+    width: 40%;
+}
+
+h3#registro>form{
+    width: 90%;
+    height: 80%;
+    padding-top: 8%;
+    padding-bottom: 8%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+h3#registro>form>div{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h3#registro>form input{
+    width: 60%;
+    height: 1%;
+}
+
+h3#registro>form label{
+    font-size: 1.2rem;
+}
+
+#errores{
+    color: red;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+}
+
+#bLogin{
+    width: 60%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    border: 0px;
+    border-radius: 8px;
+    background-color: azure;
+    color: rgb(39, 124, 39);
+    align-self: center;
+}
+
+#bLogin:hover{
+    
+    background-color: rgb(202, 202, 202) ;
+    
+}
+
+#cLabel{
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    gap: 6%;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4%;
+}
+
+/**Página Index*/
+#bienvenida{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 4%;
+    background-color: rgb(221, 245, 227);
+}
+
+
+
+
+#filtros{
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 4%;
+    background-color: rgb(221, 245, 227);
+}
+
+#filtros form{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#filtros form>input{
+    width: 20%;
+    border: 0px solid black;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 1%;
+}
+
+#filtros form>select{
+    border: 0px solid black;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 1%;
+}
+
+#bFiltrar{
+    width: 4.2%;
+    height: 2%;
+    border: 0px;
+    background-color: transparent;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); 
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+}
+
+#bFiltrar img{
+    width: 100%;
+    height: 100%;
+}
+
+
+#sobreNosotros{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    background-color: rgb(221, 245, 227);
+}
+
+#sobreNosotros>h2{
+    margin-bottom: 2%;
+}
+
+#cajaDatos{
+    width: 60%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 3%;
+    margin-bottom: 4%;
+}
+
+#cajaDatos>div>img{
+    width: 60%;
+    height: 90%;
+}
+
+#cCasa,#cEmpleados,#cValoracion{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(190, 246, 204);
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); 
+}
+
+#cCasa>label,#cEmpleados>label,#cValoracion>label{
+   font-weight: 700;
+}
+ 
+#fHiguera,#fEmpleados{
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); 
+    margin-bottom: 2%;
+}
+
+
+/**
+*   CSS ALOJAMIENTOS
+*/
+#txtAlojamientos{
+    margin:0;
+    padding-top: 4%;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(221, 245, 227);
+}
+
+#alojamientos{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    padding-top: 2%;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-bottom: 30%; 
+    background-color: rgb(221, 245, 227);
+}
+
+#alojamientos>div>a{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(229, 229, 229);
+    padding-top: 2%;
+    color: black;
+    margin-bottom: 4%;
+    border-radius: 20px;
+}
+
+#alojamientos>div>a>img{
+    width: 90%;
+    display: flex;
+    border-radius: 20px;
+}
+
+#cDatos{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+#cDatos>label{
+    width: 100%;
+}
+#cDatos>h5{
+    width: 30%;
+    color: rgb(45, 122, 65);
+    margin-left: 1%;
+}
+
+#aCajVacio{
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#alojamientos>#aCajVacio>a{
+    width: 10%;
+    margin-top: 1%;
+    padding: 0.5%;
+    text-align: center;
+    border-radius: 20px;
+    font-weight: 600;
+    color: rgb(45, 122, 65);
+}
+
+
+/**
+* CSS verAlojamiento
+*/
+
+#contenidoVA{
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#vaCajPrec{
+    position: absolute;
+    width: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+    right: 5%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); 
+    background-color: rgb(243, 243, 243);
+    margin-top: 2%;
+    justify-content: flex-start;
+    padding: 2%;
+    border-radius: 10px;
+}
+
+#vaCajPrec>label{
+    
+    width: 60%;
+    align-self: flex-start;
+    margin-bottom: 2%;
+    font-weight: 600;
+    
+}
+
+#vaCajPrec>input{
+    
+    width: 40%;
+    margin-bottom: 2%;
+    font-weight: 600;
+    background-color: rgb(243, 243, 243);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19); 
+    border: 0px;
+    
+}
+#vaCajPrec>input[type=submit]{
+    
+    width: 100%;
+    background-color: rgb(39, 124, 39);
+    padding-top:2% ;
+    padding-bottom: 2%;
+    border: 0px;
+    border-radius: 20px;
+    color: white;
+    
+}
+
+#imgDestacadaAlojamiento{
+    width: 100%;
+    height: 20%;
+    margin-left:2%;
+    margin-top: 2%;
+    display: flex;
+    align-items: center;
+}
+#imgDestacadaAlojamiento>img{
+    width: 65%;
+    height: 30%;
+    border-radius: 20px;
+}
+
+#contAloja{
+   
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 3%;
+    
+}
+
+#contAloja>h1{
+    
+    width: 100%;
+    color: rgb(39, 124, 39);
+    text-align: center;
+    
+    
+}
+
+#dtCnt{
+    
+    width: 100%;
+    display: flex;
+    flex-wrap:wrap ;
+    
+}
+
+#dtCnt>label{
+    width: 100%;
+    text-align: center;
+    
+    
+}
+
+#contenidoVA h2{
+    width: 100%;
+    font-size: 2.0rem;
+    text-align: center;
+    margin-top: 4%;
+    color: rgb(39, 124, 39);
+    justify-content: center;
+}
+
+#contenidoVA p{
+    width: 100%;
+    font-size: 1.2rem;
+    text-align:center;
+    align-self: center;
+    margin-left: 5%;
+
+}
+
+
+#galeriaAlojamiento{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+#galeriaAlojamiento img{
+    max-width: 350px;
+    max-height: 200px;
+    margin-left: 2%;
+    margin-bottom: 2%;
+}
+
+
+#cCond{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#cCond>b{
+    width: 40%;
+    text-align: right;
+    margin-right: 1%;
+}
+#cCond>label{
+    width: 50%;
+    text-align: left;
+    
+}
+
+#SComenta{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.cComentario{
+    width: 60%;
+    background-color: rgb(240, 240, 240);
+    margin-bottom: 2%;
+    padding-bottom: 1%;
+    padding-top: 1%;
+    border-radius: 40px;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2), 0 2px 2px 0 rgba(0, 0, 0, 0.19); 
+}
+
+.cComentario>label{
+    font-weight: 700;
+    color: rgb(39, 124, 39);
+    
+}
+
+#dComentario{
+    width: 40%;
+    text-align: center;
+    align-self: center;
+    
+}
+
+#dComentario>div{
+   margin-bottom: 2%;
+   margin-top: 2%;
+}
+
+#dComentario>input{
+    
+    margin-bottom: 2%;
+ }
+ 
+ /**
+ * CSS para la página Pago
+ */
+
+#cPago{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 4%;
+}
+
+#pagoTarjeta{
+    background-color: rgb(209, 247, 209);
+    margin-top: 4%;
+    padding: 3%;
+    border-radius: 20px;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19); 
+    display: flex;
+    flex-direction: column;
+}
+
+#pagoTarjeta>input{
+    margin-bottom: 2%;
+}
+
+#pagoTarjeta>button{
+    align-self: flex-end;
+}
+
+#cFechaCad{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cFechaCad>label{
+    font-weight: 600;
+    padding-right: 25.5%;
+}
+
+#cFechaCad>input{
+    width: 20%;
+    align-self: flex-end;
+    margin-bottom: 2%;
+  
+}
+
+/**
+* CSS para la página cancelarReserva
+*/
+
+#sBorradoReserva{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 4%;
+    margin-bottom: 4%;
+    font-weight: 700;
+}
+
+#sBorradoReserva>form>p{
+    color: red;
+}
+
+/**
+* CSS para la página nueva reserva
+*/
+#nrContenido{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 4%;
+    background-color: rgb(221, 245, 227);
+    
+}
+
+#btnCexistente{
+    width: 50%;
+    text-align: right;
+    font-weight: 700;
+    color: green;
+    
+}
+
+
+#btnNcliente{
+    width: 50%;
+    padding-left: 1%;
+    font-weight: 700;
+}
+
+#nrClienteExiste{
+    width: 20%;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: flex-end;
+    margin-top: 1%;
+    border-radius: 20px;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19); 
+    padding: 2%;
+    background-color: rgb(209, 247, 209);
+}
+
+#nrClienteExiste>select{
+    width: 100%;
+    margin-bottom: 2% ;
+   
+}
+
+#nrClienteExiste>input{
+    width: 50%;
+    margin-bottom: 2% ;
+   
+}
+
+#nrClienteExiste>label{
+    width: 50%;
+    text-align: left;
+   
+}
+
+#nrNuevoCliente{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: flex-end;
+    margin-top: 1%;
+    border-radius: 20px;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19); 
+    padding: 2%;
+    background-color: rgb(209, 247, 209);
+    margin-bottom: 2%;
+}
+
+#nrNuevoCliente>label{
+    align-self: flex-start;
+}
+
+#nrNuevo{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#nrNuevo>label{
+    width: 20%;
+    text-align: center;
+    margin-bottom: 2%;
+}
+
+#nrNuevo>input{
+    width: 30%;
+    
+    margin-bottom: 2%;
+   
+}
+
+#ssAloja{
+    margin-bottom: 4%;
+}
+
+/**
+* CSS para la página perfilUsuario
+*/
+#puDatosClientes{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3%;
+    
+}
+
+#puDatosClientes>h1{
+    color: rgb(39, 124, 39);
+    
+}
+
+#puDatosClientes>form{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+#puDatosClientes input{
+    width: 50%;
+}
+
+#puDatosClientes label{
+    width: 50%;
+}
+
+#puDatosClientes>form>div{
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19); 
+    display: flex;
+    padding: 2%;
+    border-radius: 10px;
+    background-color: rgb(221, 245, 227);
+}
+
+#puDatosClientes>form>button{
+    width: 20%;
+    align-self: center;
+    margin-left: 4%;
+}
+
+#puDatosClientes>form>#puCbotones{
+
+    box-shadow: none; 
+    display: flex;
+    border-radius: 10px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+    
+}
+
+/**
+* CSS para la página ReservasClientes
+*/
+
+#rcReservas{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(221, 245, 227);
+    align-items: center;
+    justify-content: center;
+}
+
+#rcReservas>h3{
+    color: rgb(39, 124, 39);
+    width: 100%;
+    text-align: center;
+    margin-top: 3%;
+    margin-bottom: 3%;
+}
+
+#rcProxRes{
+    width:90%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.rCajReserva{
+    width: 20%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19); 
+    padding-top: 2%;
+    padding-bottom: 2%;
+    border-radius: 20px;
+    background-color:  rgb(119, 221, 119);
+
+}
+
+.rCajReserva>h4{
+    width: 100%;
+}
+
+.rCajReserva>label{
+    width: 100%;
+    margin-bottom: 2%;
+}
+
+.rCajReserva>a{
+    margin-left: 2%;
+}
+
+/**
+* CSS para la página Reserva
+*/
+
+
+#DatosReserva{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    margin-top: 3%;
+}
+
+#cPrecios{
+    width: 30%;
+    position: absolute;
+    right: 2%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 7%;
+    padding-top: 1%;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19); 
+    background-color: rgb(221, 245, 227);
+    border-radius: 20px;
+    
+}
+
+#cPrecios>div{
+    width: 100%;
+    display: flex;
+    
+}
+
+#cPrecios>div>div{
+    width: 50%;
+    
+}
+
+#cPrecios>div label{
+    width: 50%;
+    text-align: center;
+   
+    
+}
+
+#cPrecios>div input{
+    width: 100%;
+     
+}
+
+#cPrecios>form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#cPrecios form>input[type=submit]{
+    width: 30%;
+    align-self: flex-end;
+    margin-right: 2%;
+    margin-bottom: 3%;
+    
+     
+}
+
+#dCliente{
+    width: 50%;
+    align-self: flex-start;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 10px 0 rgba(0, 0, 0, 0.19); 
+    margin-left: 4%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    padding-left: 2%;
+    margin-bottom: 4%;
+    text-align: center;
+    background-color: rgb(221, 245, 227);
+    border-radius: 20px;
+}
+
+#rtitDC{
+    align-self: flex-start;
+    margin-left: 1%;
+}
+
+#dCliente>div{
+    width: 100%;
+    display: flex;
+    
+}
+
+#dCliente>div label{
+    width: 50%;
+    text-align: center;
+   
+    
+}
+
+#dCliente>div input{
+    width: 50%;
+   
+    
+}
+
+#dAlojamiento{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(221, 245, 227);
+    border-radius: 20px;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    margin-top: 1%;
+    margin-bottom: 5%;
+}
+
+#dAlojamiento>div{
+    width: 100%;
+    display: flex;
+    
+}
+
+#dAlojamiento>div label{
+    width: 60%;
+    
+   
+    
+}
+
+#dAlojamiento>div input{
+    width: 30%;
+   
+    
+}
+
+/**
+* CSS de la página web
+*/
+
+#vtContenido{
+    width: 100%;
+    display: flex;
+    margin-top: 4%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#vtBotones{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-end;
+    margin-right: 3%;
+}
+
+#vtBotones>form{
+    padding: 0.5%;
+    background-color: #04AA6D;
+    border-radius: 20px;
+    color: white;
+}
+
+#vtBotones a{
+    color: white;
+}
+
+#vtDatosAR{
+    margin-bottom: 9.30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#vtDatosAR h3{
+    margin-bottom: 2%;
+}
+
+#vtDatosAR table{
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid black;
+    text-align: center;
+}
+
+#vtDatosAR th,#vtDatosAR tr,#vtDatosAR td{
+
+    padding: 12px;
+    border: 1px solid black;
+    text-align: center;
+    border-spacing: 1px;
+}
+
+#vtContenido th{
+    background-color: #04AA6D;
+    color: white;
+    border-spacing: 5px;
+    
+
+}
+
+/**
+*  CSS Footer
+*/
+
+
+footer{
+    width: 100%;
+    height: 20%;
+    background-color: rgb(56, 55, 55);
+    padding-top: 1%;
+    position: relative;
+    left: 0;
+    bottom: 0;
+}
+
+footer img{
+    width: 20%;
+}
+
+#iSociales{
+    width: 20%;
+}
+
+#iSociales img{
+    width: 10%;
+    margin-left: 2%;
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+}
+
+#fTexto{
+    width: 100%;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 25%;
+    
+}
+
+#enlaces{
+    display: flex;
+    flex-direction: column;
+    margin-left: -5%;
+}
+
+#fFondo{
+    color: white;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+h1.esp,h1.fr,h1.ing{
+    font-size: 2.5rem;
+    color: rgb(39, 124, 39);
+    margin-bottom: 1%;
+}
+
+h2.esp,h2.fr,h2.ing{
+    width: 60%;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    color: black;
+    
+}
+
+.fr,.ing{
+    display: none;
+}
+
